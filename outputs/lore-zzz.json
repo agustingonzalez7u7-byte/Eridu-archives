@@ -911,11 +911,36 @@
   {
     "version": "1.0",
     "titulo": "Blossoming Out of Ruins",
-    "resumen": "Archivo de objetos perdidos · Antigua capital. La serie Blossoming Out of Ruins consta de 4 piezas. Reúne el conjunto en las expediciones de la Cavidad Cero para desbloquear el encargo oculto asociado. Esta ficha registra el acceso a la misión.",
+    "resumen": "Archivo de objetos perdidos · Antigua capital. La serie Blossoming Out of Ruins consta de 4 piezas. Reúne el conjunto en las expediciones de la Cavidad Cero para desbloquear el encargo oculto asociado.",
     "fuente": "https://www.icy-veins.com/forums/topic/83009-how-to-find-all-hidden-commissions-in-zenless-zone-zero/",
     "categoria": "Secundarias",
-    "extra": [],
-    "tipo": "icy-veins.com"
+    "extra": [
+      [
+        "El auricular de Dennis",
+        "El auricular de Dennis señala dónde volver a entrar en la Cavidad. Esta vez Faetón debe recuperar las placas de identificación de Dennis."
+      ]
+    ],
+    "tipo": "icy-veins.com",
+    "fecha_revision": "2026-12-31",
+    "personajes": [
+      "Dennis"
+    ],
+    "facciones": [],
+    "relaciones": [
+      "El auricular de Dennis"
+    ],
+    "cronologia": "Tras completar la colección de la Antigua Capital",
+    "relevancia": "Contexto del encargo",
+    "enlaces": [
+      "https://www.icy-veins.com/forums/topic/83009-how-to-find-all-hidden-commissions-in-zenless-zone-zero/",
+      "https://gacha-data.com/zenless-zone-zero/quests/"
+    ],
+    "atribucion": "Objetivo del juego recogido por GachaData",
+    "estado": "Cotejo parcial mediante archivo secundario. Desenlace pendiente.",
+    "hechos_confirmados": [],
+    "interpretaciones": [],
+    "teorias": [],
+    "marcas_tiempo": []
   },
   {
     "version": "1.0",
@@ -929,20 +954,73 @@
   {
     "version": "1.0",
     "titulo": "Lucky Ticket",
-    "resumen": "Archivo de objetos perdidos · Antigua capital. La serie Lucky Ticket consta de 3 piezas. Reúne el conjunto en las expediciones de la Cavidad Cero para desbloquear el encargo oculto asociado. Esta ficha registra el acceso a la misión.",
+    "resumen": "Archivo de objetos perdidos · Antigua capital. La serie Lucky Ticket consta de 3 piezas. Reúne el conjunto en las expediciones de la Cavidad Cero para desbloquear el encargo oculto asociado.",
     "fuente": "https://www.icy-veins.com/forums/topic/83009-how-to-find-all-hidden-commissions-in-zenless-zone-zero/",
     "categoria": "Secundarias",
-    "extra": [],
-    "tipo": "icy-veins.com"
+    "extra": [
+      [
+        "La identificación de Parker",
+        "La búsqueda parte del lugar donde apareció el documento de Parker. Allí hay dos objetivos distintos, localizar un punto de recursos y recuperar la cartera del abuelo."
+      ]
+    ],
+    "tipo": "icy-veins.com",
+    "fecha_revision": "2026-12-31",
+    "personajes": [
+      "Parker"
+    ],
+    "facciones": [],
+    "relaciones": [
+      "La identificación de Parker"
+    ],
+    "cronologia": "Tras completar la colección de la Antigua Capital",
+    "relevancia": "Contexto del encargo",
+    "enlaces": [
+      "https://www.icy-veins.com/forums/topic/83009-how-to-find-all-hidden-commissions-in-zenless-zone-zero/",
+      "https://gacha-data.com/zenless-zone-zero/quests/"
+    ],
+    "atribucion": "Objetivo del juego recogido por GachaData",
+    "estado": "Cotejo parcial mediante archivo secundario. Desenlace pendiente.",
+    "hechos_confirmados": [],
+    "interpretaciones": [],
+    "teorias": [],
+    "marcas_tiempo": []
   },
   {
     "version": "1.0",
     "titulo": "Measurement Device",
-    "resumen": "Archivo de objetos perdidos · Antigua capital. La serie Measurement Device consta de 5 piezas. Reúne el conjunto en las expediciones de la Cavidad Cero para desbloquear el encargo oculto asociado. Esta ficha registra el acceso a la misión.",
+    "resumen": "Archivo de objetos perdidos · Antigua capital. La serie Measurement Device consta de 5 piezas. Reúne el conjunto en las expediciones de la Cavidad Cero para desbloquear el encargo oculto asociado.",
     "fuente": "https://www.icy-veins.com/forums/topic/83009-how-to-find-all-hidden-commissions-in-zenless-zone-zero/",
     "categoria": "Secundarias",
-    "extra": [],
-    "tipo": "icy-veins.com"
+    "extra": [
+      [
+        "La medalla de Zero",
+        "Zero quiere dejar su medalla de las Fuerzas de Defensa donde descansa Wade, su antiguo compañero. Faetón debe escoltarlo por la Cavidad hasta el lugar donde yacen los miembros de su unidad."
+      ]
+    ],
+    "tipo": "icy-veins.com",
+    "fecha_revision": "2026-12-31",
+    "personajes": [
+      "Zero",
+      "Wade"
+    ],
+    "facciones": [
+      "Fuerzas de Defensa"
+    ],
+    "relaciones": [
+      "La medalla de Zero"
+    ],
+    "cronologia": "Tras completar la colección de la Antigua Capital",
+    "relevancia": "Contexto del encargo",
+    "enlaces": [
+      "https://www.icy-veins.com/forums/topic/83009-how-to-find-all-hidden-commissions-in-zenless-zone-zero/",
+      "https://gacha-data.com/zenless-zone-zero/quests/"
+    ],
+    "atribucion": "Objetivo del juego recogido por GachaData",
+    "estado": "Cotejo parcial mediante archivo secundario. Desenlace pendiente.",
+    "hechos_confirmados": [],
+    "interpretaciones": [],
+    "teorias": [],
+    "marcas_tiempo": []
   },
   {
     "version": "1.0",
@@ -956,11 +1034,36 @@
   {
     "version": "1.0",
     "titulo": "Symbiosis",
-    "resumen": "Archivo de objetos perdidos · Antigua capital. La serie Symbiosis consta de 3 piezas. Reúne el conjunto en las expediciones de la Cavidad Cero para desbloquear el encargo oculto asociado. Esta ficha registra el acceso a la misión.",
+    "resumen": "Archivo de objetos perdidos · Antigua capital. La serie Symbiosis consta de 3 piezas. Reúne el conjunto en las expediciones de la Cavidad Cero para desbloquear el encargo oculto asociado.",
     "fuente": "https://www.icy-veins.com/forums/topic/83009-how-to-find-all-hidden-commissions-in-zenless-zone-zero/",
     "categoria": "Secundarias",
-    "extra": [],
-    "tipo": "icy-veins.com"
+    "extra": [
+      [
+        "La petición del investigador",
+        "Un investigador señala una ubicación concreta dentro de la Cavidad. Faetón debe llegar hasta allí y registrar datos sobre los etéreos que encuentre."
+      ]
+    ],
+    "tipo": "icy-veins.com",
+    "fecha_revision": "2026-12-31",
+    "personajes": [
+      "Faetón"
+    ],
+    "facciones": [],
+    "relaciones": [
+      "La petición del investigador"
+    ],
+    "cronologia": "Tras completar la colección de la Antigua Capital",
+    "relevancia": "Contexto del encargo",
+    "enlaces": [
+      "https://www.icy-veins.com/forums/topic/83009-how-to-find-all-hidden-commissions-in-zenless-zone-zero/",
+      "https://gacha-data.com/zenless-zone-zero/quests/"
+    ],
+    "atribucion": "Objetivo del juego recogido por GachaData",
+    "estado": "Cotejo parcial mediante archivo secundario. Desenlace pendiente.",
+    "hechos_confirmados": [],
+    "interpretaciones": [],
+    "teorias": [],
+    "marcas_tiempo": []
   },
   {
     "version": "1.0",
@@ -1169,8 +1272,36 @@
     "resumen": "La historia comienza con un bangbú melancólico en el aparcamiento de la Plaza Luciente. Después de consultar a dos vecinos, vuelve al día siguiente. Snek tiene un segundo encargo de combate, Where You Quit, They Persist.",
     "fuente": "https://download.juxia.com/news/1463",
     "categoria": "Secundarias",
-    "extra": [],
-    "tipo": "download.juxia.com"
+    "extra": [
+      [
+        "El guion y la segunda unidad",
+        "Snek, ayudante de dirección, cuenta que unos saqueadores atacaron al equipo de rodaje. Según él, la corrupción hizo que el primer bangbú confundiera las líneas del guion con órdenes. Roger insiste en que ama a Mia. Faetón sospecha que podría tratarse del segundo bangbú y consigue las coordenadas del ataque para buscarlo."
+      ]
+    ],
+    "tipo": "download.juxia.com",
+    "fecha_revision": "2026-12-31",
+    "personajes": [
+      "Roger",
+      "Mia",
+      "Snek",
+      "Faetón"
+    ],
+    "facciones": [],
+    "relaciones": [
+      "El guion y la segunda unidad"
+    ],
+    "cronologia": "Antes de Where You Quit, They Persist",
+    "relevancia": "Contexto del encargo",
+    "enlaces": [
+      "https://download.juxia.com/news/1463",
+      "https://ghost.mwb.moe/en/zenless/story/Chat/Chapter025/Side_Chat_Chapter025_302250207"
+    ],
+    "atribucion": "Texto del juego recogido por Ghost",
+    "estado": "Cotejo parcial mediante archivo secundario. Desenlace pendiente.",
+    "hechos_confirmados": [],
+    "interpretaciones": [],
+    "teorias": [],
+    "marcas_tiempo": []
   },
   {
     "version": "1.1",
@@ -1196,8 +1327,35 @@
     "resumen": "Qiuyuan y el bangbú Strongboo esperan en la avenida de las Torres Ballet. Su encargo de sumo forma parte de la iniciativa vecinal y se puede iniciar a cualquier hora.",
     "fuente": "https://download.juxia.com/news/1463",
     "categoria": "Secundarias",
-    "extra": [],
-    "tipo": "download.juxia.com"
+    "extra": [
+      [
+        "La revancha de Strongboo",
+        "Qiuyuan presenta a Strongboo como una promesa del campeonato Muscleboo que ya había alcanzado un puesto destacado. Para ayudarlo a recuperar la confianza, Faetón debe acompañarlo a la Cavidad y derrotar al rival junto a él."
+      ]
+    ],
+    "tipo": "download.juxia.com",
+    "fecha_revision": "2026-12-31",
+    "personajes": [
+      "Qiuyuan",
+      "Strongboo"
+    ],
+    "facciones": [],
+    "relaciones": [
+      "La revancha de Strongboo"
+    ],
+    "cronologia": "Tras el campeonato de Strongboo",
+    "relevancia": "Contexto del encargo",
+    "enlaces": [
+      "https://download.juxia.com/news/1463",
+      "https://ghost.mwb.moe/en/zenless/quest/10010319",
+      "https://ghost.mwb.moe/en/zenless/story_section/Chat/Chapter03/SideChat_Chapter03_1201/2"
+    ],
+    "atribucion": "Texto del juego recogido por Ghost",
+    "estado": "Cotejo parcial mediante archivo secundario. Desenlace pendiente.",
+    "hechos_confirmados": [],
+    "interpretaciones": [],
+    "teorias": [],
+    "marcas_tiempo": []
   },
   {
     "version": "1.1",
@@ -1386,8 +1544,35 @@
     "resumen": "Una convocatoria de velocidad en la red proxy abre este encargo de exploración del capítulo 4. Se identifica por el anuncio Need for Speed! y el nivel recomendado 46.",
     "fuente": "https://gachacalculator.com/games/zenless-zone-zero/quests/hdd-exploration-commissions",
     "categoria": "Secundarias",
-    "extra": [],
-    "tipo": "gachacalculator.com"
+    "extra": [
+      [
+        "El motor que busca Ault",
+        "Un vecino de Blazewood le asegura a Ault que el Golden Peregrine, un deportivo dorado, circula por una Cavidad cercana. Ault quiere conseguir su motor para Sleip y formar la pareja de piloto y vehículo más rápida del mundo. Como desconocen el terreno, Sleip pide ayuda en la red proxy."
+      ]
+    ],
+    "tipo": "gachacalculator.com",
+    "fecha_revision": "2026-12-31",
+    "personajes": [
+      "Ault",
+      "Sleip"
+    ],
+    "facciones": [],
+    "relaciones": [
+      "El motor que busca Ault"
+    ],
+    "cronologia": "Capítulo 4, antes de la persecución",
+    "relevancia": "Contexto del encargo",
+    "enlaces": [
+      "https://gachacalculator.com/games/zenless-zone-zero/quests/hdd-exploration-commissions",
+      "https://ghost.mwb.moe/en/zenless/story/Chat/Chapter04/Side_Chat_Chapter04_0502",
+      "https://ghost.mwb.moe/en/zenless/quest/10010425"
+    ],
+    "atribucion": "Texto del juego recogido por Ghost",
+    "estado": "Cotejo parcial mediante archivo secundario. Desenlace pendiente.",
+    "hechos_confirmados": [],
+    "interpretaciones": [],
+    "teorias": [],
+    "marcas_tiempo": []
   },
   {
     "version": "1.2",
@@ -3774,26 +3959,49 @@
   {
     "version": "3.5",
     "fecha": "2026-12-30",
-    "tipo": "Noticia oficial",
+    "tipo": "oficial",
     "titulo": "Lore PV Character Reveal",
     "categoria": "Lore",
     "fuente": "https://zenless.hoyoverse.com/en-us/news/168548",
-    "resumen": "HoYoverse presenta una serie de episodios vinculados a Cavidades de Roscaelifer y revela a ocho personajes. Los nombres de episodios y varios subtítulos contienen texto oculto o incompleto, por lo que solo se incorporan las denominaciones visibles y se deja el contenido audiovisual para revisión.",
+    "resumen": "HoYoverse vincula siete personajes con siete Cavidades. Ghost figura aparte en una entrada ilegible. Los fragmentos ocultos siguen sin descifrar y los diseños están en desarrollo.",
     "extra": [
-      "Episode 01 · Cretan Hollow · The Day the Morning Star Fell · Ashley Dragnard",
-      "Episode 02 · Lemnian Hollow · Sinking into the Sea of Fanatical Illusions · Merrow Lamentia",
-      "Episode 03 · Solove Hollow · The Dirge for All Souls · Rosvita Perrault",
-      "Episode 04 · Papago Hollow · Echoes of Distant Days Past · Hyde Gardener",
-      "Episode 05 · Pursenas Hollow · The ■■ of the White Castle · Lyosia Alfheim",
-      "Episode 06 · Hive Lord Hollow · The ■■ Tower of the Skies · Leona Noctua",
-      "Episode 07 · Hawara Hollow · Paradise of the ■■■■ · Lilith Antyhope",
-      "Episode ?!&??* · E■■OR%##$? · Ghost"
+      [
+        "Episode 01",
+        "Cretan Hollow · The Day the Morning Star Fell · Ashley Dragnard"
+      ],
+      [
+        "Episode 02",
+        "Lemnian Hollow · Sinking into the Sea of Fanatical Illusions · Merrow Lamentia"
+      ],
+      [
+        "Episode 03",
+        "Solove Hollow · The Dirge for All Souls · Rosvita Perrault"
+      ],
+      [
+        "Episode 04",
+        "Papago Hollow · Echoes of Distant Days Past · Hyde Gardener"
+      ],
+      [
+        "Episode 05",
+        "Pursenas Hollow · The ■■ of the White Castle · Lyosia Alfheim"
+      ],
+      [
+        "Episode 06",
+        "Hive Lord Hollow · The ■■ Tower of the Skies · Leona Noctua"
+      ],
+      [
+        "Episode 07",
+        "Hawara Hollow · Paradise of the ■■■■ · Lilith Antyhope"
+      ],
+      [
+        "Episode ?!&??*",
+        "E■■OR%##$? · Ghost"
+      ]
     ],
     "relacionadas": [
-      "Old Capital Reconstruction Plan",
-      "Cavidades de Roscaelifer"
+      "Old Capital Reconstruction Plan"
     ],
-    "summary_es": "Fuente primaria del 30 de diciembre de 2026. Revela ocho personajes asociados a episodios y Cavidades de Roscaelifer. Los fragmentos censurados se conservan como huecos, sin completar por inferencia.",
+    "summary_es": "HoYoverse vincula siete personajes con siete Cavidades. Ghost figura aparte en una entrada ilegible. Los fragmentos ocultos siguen sin descifrar y los diseños están en desarrollo.",
     "personajes": [
       "Ashley Dragnard",
       "Merrow Lamentia",
@@ -3821,18 +4029,22 @@
   {
     "version": "3.4",
     "fecha": "2026-12-31",
-    "tipo": "Noticia oficial",
+    "tipo": "oficial",
     "titulo": "Happy Birthday Severian · Nothing More to Wish For",
     "categoria": "Secundarias",
     "fuente": "https://zenless.hoyoverse.com/en-us/news/168567",
     "resumen": "Publicación oficial de cumpleaños de Severian. El personaje agradece que recuerden su cumpleaños y expresa incomodidad con el ritual de las velas. No añade hechos de cronología ni relaciones nuevas, pero queda archivada como pieza de caracterización.",
     "extra": [
-      "Severian agradece el pastel y pide evitar la parte de soplar las velas.",
-      "Cierra diciendo que pedir algo más sería demasiado codicioso."
+      [
+        "Contexto",
+        "Severian agradece el pastel y pide evitar la parte de soplar las velas."
+      ],
+      [
+        "Detalle",
+        "Cierra diciendo que pedir algo más sería demasiado codicioso."
+      ]
     ],
-    "relacionadas": [
-      "Severian · Viaje de regreso a los cielos"
-    ],
+    "relacionadas": [],
     "summary_es": "Pieza breve de caracterización publicada el 31 de diciembre de 2026.",
     "personajes": [
       "Severian"
@@ -3857,20 +4069,37 @@
   {
     "version": "3.5",
     "fecha": "2026-12-30",
-    "tipo": "Noticia oficial",
+    "tipo": "oficial",
     "titulo": "Version 3.5 In Our Times · Intel Report",
     "categoria": "Misiones",
     "fuente": "https://zenless.hoyoverse.com/en-us/news/168547",
-    "enlaces": ["https://www.youtube.com/watch?v=9PElQn6_M6U"],
+    "enlaces": [
+      "https://www.youtube.com/watch?v=9PElQn6_M6U"
+    ],
     "resumen": "El informe oficial anuncia el contenido narrativo y de eventos de la versión 3.5, titulada In Our Times. Presenta la llegada de Cecilia y Hugie, una nueva vestimenta, recompensas de Policromos, contenido de historia y nuevas actividades. El texto no sustituye el análisis del programa audiovisual.",
     "extra": [
-      "La versión se titula In Our Times.",
-      "Cecilia y Hugie son anunciados como nuevos agentes.",
-      "El informe promete nueva historia, eventos y recompensas."
+      [
+        "Contexto",
+        "La versión se titula In Our Times."
+      ],
+      [
+        "Detalle",
+        "Cecilia y Hugie son anunciados como nuevos agentes."
+      ],
+      [
+        "Alcance",
+        "El informe promete nueva historia, eventos y recompensas."
+      ]
     ],
-    "relacionadas": ["Lore PV Character Reveal", "Old Capital Reconstruction Plan"],
+    "relacionadas": [
+      "Lore PV Character Reveal",
+      "Old Capital Reconstruction Plan"
+    ],
     "summary_es": "Informe oficial publicado el 30 de diciembre de 2026 sobre la versión 3.5.",
-    "personajes": ["Cecilia", "Hugie"],
+    "personajes": [
+      "Cecilia",
+      "Hugie"
+    ],
     "facciones": [],
     "relaciones": [],
     "cronologia": "Anuncio de la versión 3.5, antes de su lanzamiento previsto.",
@@ -3889,23 +4118,44 @@
   {
     "version": "3.5",
     "fecha": "2026-12-30",
-    "tipo": "Avance oficial",
+    "tipo": "oficial",
     "titulo": "Old Capital Reconstruction Plan",
     "categoria": "Lore",
-    "fuente": "https://www.youtube.com/@ZZZ_Official/",
+    "fuente": "https://www.hoyolab.com/article/47992943",
     "enlaces": [
       "https://www.hoyolab.com/article/47992943",
       "https://zenless.hoyoverse.com/en-us/video?catchSpider=1&page=newsLink"
     ],
     "resumen": "El teaser oficial se presenta como Old Capital Reconstruction Plan_v8194 y atribuye la autoría a Ghost. El texto visible menciona cambios, una excepción por fuerza mayor y a Youkai. También lista como personajes destacados a Ghost, Ashley Dragnard, Merrow Lamentia, Rosvita Perrault, Hyde Gardener, Lyosia Alfheim, Leona Noctua y Lilith Antyhope. El contenido del vídeo queda pendiente de análisis audiovisual.",
     "extra": [
-      "Título visible: Old Capital Reconstruction Plan_v8194.",
-      "Autoría visible: Ghost.",
-      "La nota menciona incidentes por fuerza mayor, incluido Youkai."
+      [
+        "Contexto",
+        "Título visible: Old Capital Reconstruction Plan_v8194."
+      ],
+      [
+        "Detalle",
+        "Autoría visible: Ghost."
+      ],
+      [
+        "Alcance",
+        "La nota menciona incidentes por fuerza mayor, incluido Youkai."
+      ]
     ],
-    "relacionadas": ["Lore PV Character Reveal", "Cavidades de Roscaelifer"],
+    "relacionadas": [
+      "Lore PV Character Reveal"
+    ],
     "summary_es": "Teaser oficial de lore publicado el 30 de diciembre de 2026; se archiva la descripción visible, no una transcripción.",
-    "personajes": ["Ghost", "Ashley Dragnard", "Merrow Lamentia", "Rosvita Perrault", "Hyde Gardener", "Lyosia Alfheim", "Leona Noctua", "Lilith Antyhope", "Youkai"],
+    "personajes": [
+      "Ghost",
+      "Ashley Dragnard",
+      "Merrow Lamentia",
+      "Rosvita Perrault",
+      "Hyde Gardener",
+      "Lyosia Alfheim",
+      "Leona Noctua",
+      "Lilith Antyhope",
+      "Youkai"
+    ],
     "facciones": [],
     "relaciones": [],
     "cronologia": "Promoción de la versión 3.5, después de la versión 3.4.",
@@ -3924,21 +4174,37 @@
   {
     "version": "3.5",
     "fecha": "2026-12-30",
-    "tipo": "Avance oficial",
+    "tipo": "oficial",
     "titulo": "Version 3.5 Teaser · In Our Times",
     "categoria": "Lore",
     "fuente": "https://www.youtube.com/watch?v=M2vNqmd_R_Q",
-    "enlaces": ["https://zenless.hoyoverse.com/en-us/video?catchSpider=1&page=newsLink"],
+    "enlaces": [
+      "https://zenless.hoyoverse.com/en-us/video?catchSpider=1&page=newsLink",
+      "https://zenless.hoyoverse.com/en-us/news/168478"
+    ],
     "resumen": "El avance oficial vincula el inicio de la historia de la versión 3.5 con el aniversario de finalización de Roscaelifer. La descripción solo ofrece ese marco narrativo y dos frases promocionales; el contenido visual queda pendiente.",
-    "extra": ["La descripción sitúa el relato en la celebración del aniversario de finalización de Roscaelifer."],
-    "relacionadas": ["Version 3.5 In Our Times · Intel Report", "Old Capital Reconstruction Plan"],
+    "extra": [
+      [
+        "Contexto",
+        "La descripción sitúa el relato en la celebración del aniversario de finalización de Roscaelifer."
+      ]
+    ],
+    "relacionadas": [
+      "Version 3.5 In Our Times · Intel Report",
+      "Old Capital Reconstruction Plan"
+    ],
     "summary_es": "Avance oficial de la versión 3.5 publicado el 30 de diciembre de 2026.",
     "personajes": [],
     "facciones": [],
-    "relaciones": ["Roscaelifer · aniversario de finalización"],
+    "relaciones": [
+      "Roscaelifer · aniversario de finalización"
+    ],
     "cronologia": "Antes del lanzamiento de la versión 3.5.",
     "relevancia": "media",
-    "hechos_confirmados": ["El avance fue publicado por el canal oficial el 30 de diciembre de 2026.", "La descripción menciona el aniversario de finalización de Roscaelifer."],
+    "hechos_confirmados": [
+      "El avance fue publicado por el canal oficial el 30 de diciembre de 2026.",
+      "La descripción menciona el aniversario de finalización de Roscaelifer."
+    ],
     "interpretaciones": [],
     "teorias": [],
     "marcas_tiempo": [],
