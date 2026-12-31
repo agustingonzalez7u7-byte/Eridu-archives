@@ -3770,5 +3770,88 @@
     "relacionadas": [
       "El desgarro de Jinni"
     ]
+  },
+  {
+    "version": "3.5",
+    "fecha": "2026-12-30",
+    "tipo": "Noticia oficial",
+    "titulo": "Lore PV Character Reveal",
+    "categoria": "Lore",
+    "fuente": "https://zenless.hoyoverse.com/en-us/news/168548",
+    "resumen": "HoYoverse presenta una serie de episodios vinculados a Cavidades de Roscaelifer y revela a ocho personajes. Los nombres de episodios y varios subtítulos contienen texto oculto o incompleto, por lo que solo se incorporan las denominaciones visibles y se deja el contenido audiovisual para revisión.",
+    "extra": [
+      "Episode 01 · Cretan Hollow · The Day the Morning Star Fell · Ashley Dragnard",
+      "Episode 02 · Lemnian Hollow · Sinking into the Sea of Fanatical Illusions · Merrow Lamentia",
+      "Episode 03 · Solove Hollow · The Dirge for All Souls · Rosvita Perrault",
+      "Episode 04 · Papago Hollow · Echoes of Distant Days Past · Hyde Gardener",
+      "Episode 05 · Pursenas Hollow · The ■■ of the White Castle · Lyosia Alfheim",
+      "Episode 06 · Hive Lord Hollow · The ■■ Tower of the Skies · Leona Noctua",
+      "Episode 07 · Hawara Hollow · Paradise of the ■■■■ · Lilith Antyhope",
+      "Episode ?!&??* · E■■OR%##$? · Ghost"
+    ],
+    "relacionadas": [
+      "Old Capital Reconstruction Plan",
+      "Cavidades de Roscaelifer"
+    ],
+    "summary_es": "Fuente primaria del 30 de diciembre de 2026. Revela ocho personajes asociados a episodios y Cavidades de Roscaelifer. Los fragmentos censurados se conservan como huecos, sin completar por inferencia.",
+    "personajes": [
+      "Ashley Dragnard",
+      "Merrow Lamentia",
+      "Rosvita Perrault",
+      "Hyde Gardener",
+      "Lyosia Alfheim",
+      "Leona Noctua",
+      "Lilith Antyhope",
+      "Ghost"
+    ],
+    "facciones": [],
+    "relaciones": [],
+    "cronologia": "Promoción oficial de la versión 3.5, posterior a la versión 3.4.",
+    "relevancia": "alta",
+    "hechos_confirmados": [
+      "Los ocho nombres y sus episodios aparecen en el informe oficial.",
+      "El artículo advierte que los personajes mostrados siguen en desarrollo."
+    ],
+    "interpretaciones": [],
+    "teorias": [],
+    "marcas_tiempo": [],
+    "atribucion": "fuente primaria",
+    "estado": "descripción oficial revisada; vídeo/teaser pendiente"
+  },
+  {
+    "version": "3.4",
+    "fecha": "2026-12-31",
+    "tipo": "Noticia oficial",
+    "titulo": "Happy Birthday Severian · Nothing More to Wish For",
+    "categoria": "Secundarias",
+    "fuente": "https://zenless.hoyoverse.com/en-us/news/168567",
+    "resumen": "Publicación oficial de cumpleaños de Severian. El personaje agradece que recuerden su cumpleaños y expresa incomodidad con el ritual de las velas. No añade hechos de cronología ni relaciones nuevas, pero queda archivada como pieza de caracterización.",
+    "extra": [
+      "Severian agradece el pastel y pide evitar la parte de soplar las velas.",
+      "Cierra diciendo que pedir algo más sería demasiado codicioso."
+    ],
+    "relacionadas": [
+      "Severian · Viaje de regreso a los cielos"
+    ],
+    "summary_es": "Pieza breve de caracterización publicada el 31 de diciembre de 2026.",
+    "personajes": [
+      "Severian"
+    ],
+    "facciones": [
+      "División del Orden Metropolitano"
+    ],
+    "relaciones": [],
+    "cronologia": "Durante la promoción posterior a la versión 3.4.",
+    "relevancia": "baja",
+    "hechos_confirmados": [
+      "HoYoverse publicó la pieza el 31 de diciembre de 2026.",
+      "El texto está centrado en el cumpleaños de Severian."
+    ],
+    "interpretaciones": [
+      "La escena refuerza su tono reservado y su incomodidad con la atención personal."
+    ],
+    "teorias": [],
+    "marcas_tiempo": [],
+    "atribucion": "fuente primaria"
   }
 ]
