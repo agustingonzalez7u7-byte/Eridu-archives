@@ -1,0 +1,12 @@
+const fs = require('node:fs');
+const path = require('node:path');
+process.chdir(path.join(__dirname,'..','outputs'));
+const html = fs.readFileSync('index.html','utf8');
+const start = html.indexOf('const lore=') + 11;
+const end = html.indexOf(';(function setup()',start);
+if(start<11 || end<start || !fs.existsSync('fairy.gif')) throw Error('Falta la base de Cinta Cero');
+const lore = JSON.parse(fs.readFileSync('lore-zzz.json','utf8'));
+if(lore.length<195 || !lore.some(x=>x.titulo.includes('Prophecy'))) throw Error('Archivo incompleto');
+const result = html.slice(0,start)+JSON.stringify(lore).replace(/<\/script/gi,'<\\/script')+html.slice(end);
+fs.writeFileSync('index.html',result);
+console.log(lore.length,'historias');
