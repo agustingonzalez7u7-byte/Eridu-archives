@@ -3853,5 +3853,96 @@
     "teorias": [],
     "marcas_tiempo": [],
     "atribucion": "fuente primaria"
+  },
+  {
+    "version": "3.5",
+    "fecha": "2026-12-30",
+    "tipo": "Noticia oficial",
+    "titulo": "Version 3.5 In Our Times · Intel Report",
+    "categoria": "Misiones",
+    "fuente": "https://zenless.hoyoverse.com/en-us/news/168547",
+    "enlaces": ["https://www.youtube.com/watch?v=9PElQn6_M6U"],
+    "resumen": "El informe oficial anuncia el contenido narrativo y de eventos de la versión 3.5, titulada In Our Times. Presenta la llegada de Cecilia y Hugie, una nueva vestimenta, recompensas de Policromos, contenido de historia y nuevas actividades. El texto no sustituye el análisis del programa audiovisual.",
+    "extra": [
+      "La versión se titula In Our Times.",
+      "Cecilia y Hugie son anunciados como nuevos agentes.",
+      "El informe promete nueva historia, eventos y recompensas."
+    ],
+    "relacionadas": ["Lore PV Character Reveal", "Old Capital Reconstruction Plan"],
+    "summary_es": "Informe oficial publicado el 30 de diciembre de 2026 sobre la versión 3.5.",
+    "personajes": ["Cecilia", "Hugie"],
+    "facciones": [],
+    "relaciones": [],
+    "cronologia": "Anuncio de la versión 3.5, antes de su lanzamiento previsto.",
+    "relevancia": "alta",
+    "hechos_confirmados": [
+      "HoYoverse anunció la versión 3.5 In Our Times.",
+      "Cecilia y Hugie fueron anunciados como nuevos agentes.",
+      "El informe menciona nueva historia y eventos."
+    ],
+    "interpretaciones": [],
+    "teorias": [],
+    "marcas_tiempo": [],
+    "atribucion": "fuente primaria",
+    "estado": "informe textual revisado; programa audiovisual pendiente"
+  },
+  {
+    "version": "3.5",
+    "fecha": "2026-12-30",
+    "tipo": "Avance oficial",
+    "titulo": "Old Capital Reconstruction Plan",
+    "categoria": "Lore",
+    "fuente": "https://www.youtube.com/@ZZZ_Official/",
+    "enlaces": [
+      "https://www.hoyolab.com/article/47992943",
+      "https://zenless.hoyoverse.com/en-us/video?catchSpider=1&page=newsLink"
+    ],
+    "resumen": "El teaser oficial se presenta como Old Capital Reconstruction Plan_v8194 y atribuye la autoría a Ghost. El texto visible menciona cambios, una excepción por fuerza mayor y a Youkai. También lista como personajes destacados a Ghost, Ashley Dragnard, Merrow Lamentia, Rosvita Perrault, Hyde Gardener, Lyosia Alfheim, Leona Noctua y Lilith Antyhope. El contenido del vídeo queda pendiente de análisis audiovisual.",
+    "extra": [
+      "Título visible: Old Capital Reconstruction Plan_v8194.",
+      "Autoría visible: Ghost.",
+      "La nota menciona incidentes por fuerza mayor, incluido Youkai."
+    ],
+    "relacionadas": ["Lore PV Character Reveal", "Cavidades de Roscaelifer"],
+    "summary_es": "Teaser oficial de lore publicado el 30 de diciembre de 2026; se archiva la descripción visible, no una transcripción.",
+    "personajes": ["Ghost", "Ashley Dragnard", "Merrow Lamentia", "Rosvita Perrault", "Hyde Gardener", "Lyosia Alfheim", "Leona Noctua", "Lilith Antyhope", "Youkai"],
+    "facciones": [],
+    "relaciones": [],
+    "cronologia": "Promoción de la versión 3.5, después de la versión 3.4.",
+    "relevancia": "alta",
+    "hechos_confirmados": [
+      "El teaser oficial lleva el título Old Capital Reconstruction Plan.",
+      "La descripción pública atribuye la escritura a Ghost.",
+      "La descripción enumera ocho personajes destacados y menciona a Youkai."
+    ],
+    "interpretaciones": [],
+    "teorias": [],
+    "marcas_tiempo": [],
+    "atribucion": "fuente primaria; descripción pública",
+    "estado": "pendiente de análisis del vídeo; no se publica transcripción"
+  },
+  {
+    "version": "3.5",
+    "fecha": "2026-12-30",
+    "tipo": "Avance oficial",
+    "titulo": "Version 3.5 Teaser · In Our Times",
+    "categoria": "Lore",
+    "fuente": "https://www.youtube.com/watch?v=M2vNqmd_R_Q",
+    "enlaces": ["https://zenless.hoyoverse.com/en-us/video?catchSpider=1&page=newsLink"],
+    "resumen": "El avance oficial vincula el inicio de la historia de la versión 3.5 con el aniversario de finalización de Roscaelifer. La descripción solo ofrece ese marco narrativo y dos frases promocionales; el contenido visual queda pendiente.",
+    "extra": ["La descripción sitúa el relato en la celebración del aniversario de finalización de Roscaelifer."],
+    "relacionadas": ["Version 3.5 In Our Times · Intel Report", "Old Capital Reconstruction Plan"],
+    "summary_es": "Avance oficial de la versión 3.5 publicado el 30 de diciembre de 2026.",
+    "personajes": [],
+    "facciones": [],
+    "relaciones": ["Roscaelifer · aniversario de finalización"],
+    "cronologia": "Antes del lanzamiento de la versión 3.5.",
+    "relevancia": "media",
+    "hechos_confirmados": ["El avance fue publicado por el canal oficial el 30 de diciembre de 2026.", "La descripción menciona el aniversario de finalización de Roscaelifer."],
+    "interpretaciones": [],
+    "teorias": [],
+    "marcas_tiempo": [],
+    "atribucion": "fuente primaria; descripción pública",
+    "estado": "pendiente de análisis del vídeo; no se infiere lore adicional"
   }
 ]
