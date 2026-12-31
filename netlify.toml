@@ -1,0 +1,3 @@
+[build]
+  command = "node work/build.cjs"
+  publish = "outputs"
