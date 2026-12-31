@@ -1,0 +1,40 @@
+{
+  "updated_at": "2026-12-31T06:58:39-03:00",
+  "incremental": {
+    "since": "2026-12-31T00:58:36-03:00",
+    "official_site": {"status": "revisado", "new_records": ["Lore PV Character Reveal", "Happy Birthday Severian · Nothing More to Wish For"]},
+    "ZZZ_Official": {"status": "revisado", "notes": "El índice oficial mantiene Old Capital Reconstruction Plan, Version 3.5 Teaser y el programa especial. Kafka Character Demo y The Ridu Tour siguen pendientes de análisis audiovisual."},
+    "LucasZZZ": {"status": "sin novedad verificable", "pending": ["GiNRd1H1Z1g"], "notes": "No se encontró transcripción o vídeo nuevo verificable en esta ejecución."},
+    "X_ZZZ_ES_ZZZ_EN": {"status": "revisado mediante fuentes públicas indexadas", "notes": "No se registran publicaciones como hechos independientes sin una página pública verificable."}
+  },
+  "historical": {
+    "from": "2024-07-04",
+    "status": "incompleta",
+    "versions": ["1.0", "1.1", "1.2", "1.3", "1.4", "1.5", "1.6", "1.7", "2.0", "2.8", "3.0", "3.1", "3.2", "3.3", "3.4", "3.5"],
+    "priority": ["1.0 urbana y combate", "1.1 urbana y combate", "desbloqueos con historia", "1.2"],
+    "coverage_note": "No se marca completa. El workspace no conserva work/texts.json ni las tres transcripciones parciales originales. No se publicaron originales ni transcripciones."
+  },
+  "lucaszzz_catalog": {
+    "channel": "@LucasZZZLore",
+    "initial_target": 30,
+    "processed_public_ids": ["vNZQR2qZi58", "1R8OBfe6q60"],
+    "pending_ids": ["GiNRd1H1Z1g"],
+    "shorts_and_old_videos": "pendientes de recuperar por lotes",
+    "coverage": "parcial"
+  },
+  "publication": {
+    "repository": "https://github.com/agustingonzalez7u7-byte/Eridu-archives",
+    "netlify": "new-eridu-archives",
+    "status": "repositorio correcto vinculado y deploy lanzado",
+    "build": "node work/build.cjs",
+    "publish": "outputs",
+    "public_check": "HTTP 200; página pública conserva 195 historias y Fairy antes del nuevo lote",
+    "pending": "confirmar que el nuevo deploy GitHub termine como Production deploy"
+  },
+  "private_coverage": {
+    "original_texts": 19,
+    "reviewed_passages": 0,
+    "omissions_priority": ["misiones urbanas 1.0", "combate 1.0", "misiones urbanas 1.1", "combate 1.1", "desbloqueos", "1.2"],
+    "published_originals": false
+  }
+}
