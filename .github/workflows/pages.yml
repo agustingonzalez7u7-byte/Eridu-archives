@@ -1,0 +1,52 @@
+name: Cinta Cero Pages
+on:
+  push:
+    branches: [main]
+    paths: ['outputs/**', '.github/workflows/pages.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Validate and prepare public files
+        run: |
+          mkdir site
+          cp outputs/{fairy.gif,index.html,lore-zzz.json} site/
+          node <<'NODE'
+          const fs = require('fs')
+          const rows = require('./site/lore-zzz.json')
+          const titles = new Set(rows.map(r=>r.titulo))
+          const file = 'site/index.html'
+          let html = fs.readFileSync(file,'utf8')
+          if (rows.length < 206 || titles.size !== rows.length || !titles.has('Prophecy · La profecía') || !html.includes(JSON.stringify(rows))) throw Error('Invalid archive')
+          const old = 'https://new-eridu-archives.netlify.app/'
+          html = html.replaceAll(old,'https://agustingonzalez7u7-byte.github.io/Eridu-archives/')
+            .replace(/\d+ CINTAS · 60 MARCAS/, (rows.length+20)+' CINTAS · 60 MARCAS')
+            .replace(/ÍNDICE DE CINTAS · \d+ HISTORIAS/, 'ÍNDICE DE CINTAS · '+rows.length+' HISTORIAS')
+            .replace('window.openFairy=()=>{', "window.openFairy=()=>{window.open('"+old+"','_blank','noopener');return;")
+            .replaceAll('Enviar feedback','Enviar feedback en Netlify')
+          const count = (html.match(/data-tape="\d+"/g)||[]).length
+          const extra = rows.slice(count).map((r,i)=>'<li><a href="#ficha-'+(count+i+1)+'" data-tape="'+(count+i)+'">'+r.titulo.replaceAll('&','&amp;').replaceAll('<','&lt;')+'</a></li>').join('')
+          if(extra) html = html.replace('</ol></details></main>',()=>'</ol><h3>Más fichas</h3><ol>'+extra+'</ol></details></main>')
+          if((html.match(/data-tape="\d+"/g)||[]).length !== rows.length) throw Error('Index mismatch')
+          fs.writeFileSync(file,html)
+          NODE
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - uses: actions/deploy-pages@v4
+        id: deploy
