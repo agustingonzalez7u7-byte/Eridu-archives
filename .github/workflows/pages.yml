@@ -37,7 +37,7 @@ jobs:
           html = html.replaceAll(old,'https://agustingonzalez7u7-byte.github.io/Eridu-archives/')
             .replace(/\d+ CINTAS · 60 MARCAS/, (rows.length+20)+' CINTAS · 60 MARCAS')
             .replace(/ÍNDICE DE CINTAS · \d+ HISTORIAS/, 'ÍNDICE DE CINTAS · '+rows.length+' HISTORIAS')
-            .replace('window.openFairy=()=>{', "window.openFairy=()=>{window.open('"+old+"','_blank','noopener');return;")
+            .replace('window.openFairy=()=>{', "window.openFairy=()=>{window.open('"+old+"feedback/','_blank','noopener');return;")
             .replaceAll('Enviar feedback','Enviar feedback en Netlify')
           const count = (html.match(/data-tape="\d+"/g)||[]).length
           const extra = rows.slice(count).map((r,i)=>'<li><a href="#ficha-'+(count+i+1)+'" data-tape="'+(count+i)+'">'+r.titulo.replaceAll('&','&amp;').replaceAll('<','&lt;')+'</a></li>').join('')
