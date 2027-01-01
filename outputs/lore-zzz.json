@@ -4210,5 +4210,64 @@
     "marcas_tiempo": [],
     "atribucion": "fuente primaria; descripción pública",
     "estado": "pendiente de análisis del vídeo; no se infiere lore adicional"
+  },
+  {
+    "version": "3.4",
+    "fecha": "2026-12-30",
+    "tipo": "oficial",
+    "titulo": "Surprises Are on the Way · Inicio de sesión de Año Nuevo",
+    "categoria": "Secundarias",
+    "fuente": "https://zenless.hoyoverse.com/en-us/news/168539",
+    "resumen": "Evento temporal de inicio de sesión anunciado por HoYoverse. Del 1 al 12 de enero de 2027, los proxies que hayan desbloqueado Eventos y alcancen el nivel de Inter-Knot 5 pueden iniciar sesión durante siete días para obtener 1600 Policromos.",
+    "extra": [
+      ["Duración", "Del 1 de enero de 2027 a las 10:00 al 12 de enero de 2027 a las 03:59, hora del servidor."],
+      ["Requisito", "Nivel de Inter-Knot 5, prólogo Liebre y proxy completado y función Eventos desbloqueada."],
+      ["Recompensa", "1600 Policromos por iniciar sesión durante siete días."]
+    ],
+    "relacionadas": ["Version 3.5 In Our Times · Intel Report"],
+    "summary_es": "Evento temporal oficial de enero de 2027.",
+    "personajes": [],
+    "facciones": [],
+    "relaciones": [],
+    "cronologia": "Durante la fase final de la versión 3.4 y antes del lanzamiento de la versión 3.5.",
+    "relevancia": "baja",
+    "hechos_confirmados": [
+      "HoYoverse fijó el evento entre el 1 y el 12 de enero de 2027.",
+      "La recompensa anunciada es de 1600 Policromos."
+    ],
+    "interpretaciones": [],
+    "teorias": [],
+    "marcas_tiempo": [],
+    "atribucion": "fuente primaria"
+  },
+  {
+    "version": "3.4",
+    "fecha": "2026-12-30",
+    "tipo": "oficial",
+    "titulo": "Snap! Tracking Hot Topics!",
+    "categoria": "Secundarias",
+    "fuente": "https://zenless.hoyoverse.com/en-us/news/168540",
+    "resumen": "Evento temporal de combate en Sexta Calle. Tras completar las comisiones requeridas, los proxies pueden superar seis fases que se desbloquean una por día y usar la habilidad Flash of Insight para mejorar los filtros de cada escenario.",
+    "extra": [
+      ["Duración", "Del 1 de enero de 2027 a las 10:00 al 12 de enero de 2027 a las 03:59, hora del servidor."],
+      ["Requisito", "Nivel de Inter-Knot 20 y Capítulo 1 - Intermedio completado."],
+      ["Recompensas", "Calibrador de sintonización, Policromos, Boopons y otros materiales."]
+    ],
+    "relacionadas": ["Surprises Are on the Way · Inicio de sesión de Año Nuevo"],
+    "summary_es": "Evento temporal de combate oficial con seis fases.",
+    "personajes": ["Sheila"],
+    "facciones": [],
+    "relaciones": [],
+    "cronologia": "Durante la fase final de la versión 3.4.",
+    "relevancia": "baja",
+    "hechos_confirmados": [
+      "El evento se desarrolla en Sexta Calle.",
+      "Una fase nueva se desbloquea cada día.",
+      "La página oficial anuncia seis fases."
+    ],
+    "interpretaciones": [],
+    "teorias": [],
+    "marcas_tiempo": [],
+    "atribucion": "fuente primaria"
   }
 ]
