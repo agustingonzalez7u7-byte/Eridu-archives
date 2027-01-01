@@ -1,3 +1,26 @@
 [build]
-  command = "node work/build.cjs"
   publish = "outputs"
+  command = '''
+node work/build.cjs &&
+node <<'NODE'
+const fs = require('node:fs')
+const html = fs.readFileSync('outputs/index.html','utf8')
+const feedback = html
+  .replace("<form id='ticketForm'", "<form data-netlify='true' action='/feedback/' id='ticketForm'")
+  .replace("fetch('/',{method:'POST'", "fetch('/feedback/',{method:'POST'")
+  .replace('<meta charset=utf-8>', '<meta charset=utf-8><meta name="robots" content="noindex">')
+  .replace('</html>', '<script>window.addEventListener("load",()=>window.openFairy())</script></html>')
+for (const marker of ["data-netlify='true'", "fetch('/feedback/'", '()=>window.openFairy()']) {
+  if (!feedback.includes(marker)) throw Error('Check Fairy markup: '+marker)
+}
+fs.mkdirSync('outputs/feedback',{recursive:true})
+fs.copyFileSync('outputs/fairy.gif','outputs/feedback/fairy.gif')
+fs.writeFileSync('outputs/feedback/index.html',feedback)
+NODE
+'''
+
+[[redirects]]
+  from = "/"
+  to = "https://agustingonzalez7u7-byte.github.io/Eridu-archives/"
+  status = 301
+  force = true
