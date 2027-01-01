@@ -4378,5 +4378,45 @@
     "marcas_tiempo": ["00:28", "01:06", "03:21", "11:00", "13:12", "14:47", "15:34"],
     "atribucion": "LucasZZZ",
     "estado": "analizado mediante transcripción automática; no se publica la transcripción"
+  },
+  {
+    "version": "3.5",
+    "fecha": "2026-12-31",
+    "tipo": "oficial",
+    "titulo": "Version 3.5 · In Our Times · anuncio de lanzamiento",
+    "categoria": "Lore",
+    "fuente": "https://www.hoyoverse.com/en-us/news/168603",
+    "resumen": "HoYoverse anuncia que la versión 3.5 llegará el 13 de enero de 2027. La trama retoma la celebración del aniversario de Roscaelifer tras la crisis de la Cavidad del Señor de la Colmena. Cecilia, antes conocida como Cersea, recibe una invitación para actuar, mientras las anomalías restantes complican los cálculos de Rosetta Data. El comunicado adelanta un viaje del Proxy hacia un mundo nuevo y un tráiler de lore de la versión.",
+    "summary_es": "Comunicado oficial de HoYoverse sobre el lanzamiento y los ejes narrativos de la versión 3.5.",
+    "personajes": [
+      "Cecilia",
+      "Cersea",
+      "Hugie Hermond",
+      "Faetón"
+    ],
+    "facciones": [
+      "Sunbringers",
+      "Rosetta Data"
+    ],
+    "relaciones": [
+      "Cecilia · Cersea · identidad artística anterior",
+      "Roscaelifer · Sunbringers · celebración de reconstrucción",
+      "Proxy · mundo nuevo · próximo viaje"
+    ],
+    "cronologia": "Después de la erupción de la Cavidad del Señor de la Colmena y antes del lanzamiento de la versión 3.5, previsto para el 13 de enero de 2027.",
+    "relevancia": "alta",
+    "hechos_confirmados": [
+      "La versión 3.5 se lanzará el 13 de enero de 2027.",
+      "Cecilia, anteriormente Cersea, se incorpora como agente S.",
+      "La historia tratará la celebración de Roscaelifer y anomalías que afectan a los cálculos de Rosetta Data.",
+      "El comunicado anuncia un viaje del Proxy hacia un mundo nuevo."
+    ],
+    "interpretaciones": [
+      "La celebración funciona como señal narrativa de reconstrucción después de la crisis de la Cavidad del Señor de la Colmena."
+    ],
+    "teorias": [],
+    "marcas_tiempo": [],
+    "atribucion": "HoYoverse",
+    "estado": "verificado mediante comunicado oficial; síntesis publicada sin reproducir el texto íntegro"
   }
 ]
